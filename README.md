@@ -1,6 +1,6 @@
 # Equipment cards: the analyses behind the numbers
 
-The equipment cards and the blog post on running time quote numbers from three analyses of public equipment data. This repository holds those three analyses: the write-ups, the code, the result tables and the figures. Anyone can rerun them from the original public data and check every number.
+The equipment cards and the blog post on equipment utilization quote numbers from three analyses of public equipment data. This repository holds those three analyses: the write-ups, the code, the result tables and the figures. Anyone can rerun them from the original public data and check every number.
 
 | Case | Equipment and question | Data |
 |---|---|---|

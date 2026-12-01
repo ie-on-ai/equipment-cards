@@ -1,12 +1,13 @@
 # Equipment cards: the analyses behind the numbers
 
-The equipment cards and the blog post on equipment utilization quote numbers from three analyses of public equipment data. This repository holds those three analyses: the write-ups, the code, the result tables and the figures. Anyone can rerun them from the original public data and check every number.
+The equipment cards and the blog post on equipment utilization quote numbers from analyses of public equipment data. This repository holds those analyses: the write-ups, the code, the result tables and the figures. Anyone can rerun them from the original public data and check every number.
 
 | Case | Equipment and question | Data |
 |---|---|---|
 | [`cases/2026-11-23-metropt3-compressor`](cases/2026-11-23-metropt3-compressor) | A metro train's air compressor: what normal operation looks like, and do the reported air leaks show beforehand? | MetroPT-3 (UCI, CC BY 4.0) |
 | [`cases/2026-11-23-heavy-clay-line`](cases/2026-11-23-heavy-clay-line) | A brick production line: where is OEE lost, and does the plant's figure agree with its stop list? | Heavy clay OEE and downtime (Zenodo, CC BY 4.0) |
 | [`cases/2026-11-30-secom-yield`](cases/2026-11-30-secom-yield) | A semiconductor line: do its process signals tell the entities that fail line test from those that pass, later in production? | SECOM (UCI, CC BY 4.0) |
+| [`cases/2026-12-01-metropt-learned-detectors`](cases/2026-12-01-metropt-learned-detectors) | The same metro compressor: do learned anomaly detectors, fitted on 2020, catch the 2022 failures with fewer false alerts than a rule? | MetroPT-3 (UCI) and MetroPT, MetroPT2 (Zenodo), CC BY 4.0 |
 
 Each case folder has its own README: what each file is, and where the numbers quoted on the cards and in the post come from.
 
@@ -25,12 +26,13 @@ The write-ups and scripts mention commit hashes (for example `5fef500`). Those p
 Requirements:
 - **R** (the cases were run with R 4.6.1);
 - **R packages:** `data.table`, `ggplot2` and `jsonlite`, plus `gghanji` for the chart theme;
-- **`unzip` and `cut`** on the command line, and `shasum` or `sha256sum`.
+- **`unzip` and `cut`** on the command line, and `shasum` or `sha256sum`;
+- **for the learned-detector case:** the R package `isotree`, and [`uv`](https://docs.astral.sh/uv/) with Python 3.13, which installs the autoencoder's pinned PyTorch from the case's `py/uv.lock` on first use.
 
 `gghanji` is the author's MIT-licensed chart theme, in [github.com/iParkHanji/colorscheme-hanji](https://github.com/iParkHanji/colorscheme-hanji) (folder `gghanji`). To install it:
 
 ```r
-install.packages(c("data.table", "ggplot2", "jsonlite", "remotes"))
+install.packages(c("data.table", "ggplot2", "jsonlite", "isotree", "remotes"))
 remotes::install_github("iParkHanji/colorscheme-hanji", subdir = "gghanji")
 ```
 
@@ -41,6 +43,7 @@ Rscript bin/download-data.R                          # fetch the data from UCI a
 Rscript cases/2026-11-23-metropt3-compressor/run.R   # rebuild one case: out/, figures/ and case.json
 Rscript cases/2026-11-23-heavy-clay-line/run.R
 Rscript cases/2026-11-30-secom-yield/run.R
+Rscript cases/2026-12-01-metropt-learned-detectors/run.R   # needs the 2022 files (about 2.9 GB)
 ```
 
 **Where files go:**
@@ -53,11 +56,12 @@ If a source changes its files, `bin/download-data.R` stops at the checksum. The 
 
 ## Licences
 
-- **Code** (`R/`, `bin/`, every `run.R` and `scripts/`): MIT, see [`LICENSE`](LICENSE).
+- **Code** (`R/`, `bin/`, every `run.R`, `scripts/` and `py/`): MIT, see [`LICENSE`](LICENSE).
 - **Text and figures** (the write-ups, checkpoints, READMEs, result tables and figures): Creative Commons Attribution 4.0 International, see [`LICENSE-TEXT.md`](LICENSE-TEXT.md).
 - **Data:** not included. Each dataset keeps its own licence, given in its record in `datasets/` and below. Cite the datasets when you use them:
   - **MetroPT-3:** Davari, N., Veloso, B., Ribeiro, R., & Gama, J. (2023). MetroPT-3 Dataset. UCI Machine Learning Repository. https://doi.org/10.24432/C5VW3R. Licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as stated on the UCI page.
   - **Heavy clay:** Ntoas, P. (2025). Overall Equipment Effectiveness and Downtime datasets in Heavy Clay production line (1.0). Zenodo. https://doi.org/10.5281/zenodo.17855209. Licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as stated on the Zenodo page and in its README.md.
   - **SECOM:** McCann, M., & Johnston, A. (2008). SECOM [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C54305. Licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as stated on the UCI page.
+  - **MetroPT and MetroPT2 (2022):** Veloso, B., Ribeiro, R. P., Gama, J., & Pereira, P. M. (2022). The MetroPT dataset for predictive maintenance. Scientific Data, 9, 764. https://doi.org/10.1038/s41597-022-01877-3. Data: Zenodo, https://doi.org/10.5281/zenodo.6854240 and https://doi.org/10.5281/zenodo.7766691. Licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as stated on the Zenodo record.
 
 Copyright © 2026 Kay Park.

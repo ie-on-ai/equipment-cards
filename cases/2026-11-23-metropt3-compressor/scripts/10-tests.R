@@ -1,4 +1,4 @@
-# H1, H2, H3. Rules agreed with Kay on 2026-11-23 (checkpoint.md sections 4 and 7), fixed before any
+# H1, H2, H3. Rules agreed with the author on 2026-11-23 (checkpoint.md sections 4 and 7), fixed before any
 # failure window was looked at. Seen beforehand: the overall census, the cycle table, one 45-minute
 # window in February, and the under-load share per month.
 #

@@ -1,6 +1,6 @@
 # Checkpoint: metro train compressor (MetroPT-3)
 
-For Kay, 2026-11-23. Nothing has been tested. Two things need your answer: the unit (section 3) and the hypotheses (section 4). Numbers are from `out/`; detail is in `case.org`.
+For the author, 2026-11-23. Nothing has been tested. Two things need your answer: the unit (section 3) and the hypotheses (section 4). Numbers are from `out/`; detail is in `case.org`.
 
 ## 1. What the data is, and what it misses
 
@@ -66,13 +66,13 @@ Anything between is "cannot tell". A failure with no usable window day or fewer 
 - In the source's failure table, the second row is numbered #1 again and its maintenance is dated "30Apr".
 - The under-load share by month ranges from 5.9% in February to 27.0% in June (`out/census-months.csv`).
 
-## 7. Kay's answers (2026-11-23)
+## 7. The author's answers (2026-11-23)
 
-Kay agreed: the load cycle as the unit, and the three hypotheses with their rules as written in section 4. No failure window had been looked at when the rules were fixed.
+The author agreed: the load cycle as the unit, and the three hypotheses with their rules as written in section 4. No failure window had been looked at when the rules were fixed.
 
 ## 8. A finer grain: the hourly watch (rule fixed 2026-11-23, before any hourly value was computed)
 
-Kay said to go on with the recommendation after the daily tests: test a finer grain, with the rule fixed before looking. This section is that rule. It was written before any hourly table or figure existed.
+The author said to go on with the recommendation after the daily tests: test a finer grain, with the rule fixed before looking. This section is that rule. It was written before any hourly table or figure existed.
 
 **What has been seen that bears on it:** the daily values around each failure (the three days before are ordinary), the under-load share inside each reported window (0.97 to 0.99), and the eight high days with no report. No hourly value has been computed.
 

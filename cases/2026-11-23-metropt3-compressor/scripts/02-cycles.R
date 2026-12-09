@@ -1,4 +1,4 @@
-# PROPOSED unit (Kay confirms at the checkpoint): the load cycle.
+# PROPOSED unit (the author confirms at the checkpoint): the load cycle.
 # The compressor goes under load when pressure in the air production unit falls to its start level,
 # pumps until the pressure is back up, then rests (off or running offloaded) until the next start.
 # "Under load" is read from the motor current, by the description's own bands: about 7 A under load,

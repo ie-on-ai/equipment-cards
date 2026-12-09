@@ -10,7 +10,7 @@ The air production unit of an operating metro train in Porto: an electric motor 
 - *2020, February to September* (MetroPT-3, UCI; record =metropt-3=): every tenth reading, with the operator's reports of four air leaks. All of it was read in the case =2026-11-23-metropt3-compressor=: the leaks show while they happen (more time under load), but neither a daily nor an hourly watch on the share of time under load warned before them, and the hourly watch alerted on 26.5% of quiet days.
 - *2022, January to July* (MetroPT and MetroPT2, Zenodo, CC BY 4.0; records =metropt-2022-jan-jun=, =metropt-2022-apr-jul=): two files at 1 Hz, overlapping from 28 April to 30 June, with five reported failures between them: three air leaks and two oil leaks (data paper, Table 2; Zenodo record). Never read by any case.
 
-Question 5, how do we keep it running as usual, asked by Kay: can a learned anomaly detector be applied, and does it do better than the rule-based watch? Methods new here: two learned anomaly detectors, an isolation forest and an autoencoder, each fitted on normal hours of 2020 only and given the compressor's state or not. Plain rival: the 2020 case's hourly watch on the share of time under load, judged the same way.
+Question 5, how do we keep it running as usual, asked by the author: can a learned anomaly detector be applied, and does it do better than the rule-based watch? Methods new here: two learned anomaly detectors, an isolation forest and an autoencoder, each fitted on normal hours of 2020 only and given the compressor's state or not. Plain rival: the 2020 case's hourly watch on the share of time under load, judged the same way.
 
 ** Hold-back (2026-12-01, before the first look)
 All of 2022 is held back, both files; read only from their header lines and time stamps, and one quiet day's values (=scripts/01-hold-back.R=; =out/hold-back.csv=, =out/hold-back-columns.csv=, =out/hold-back-overlap.csv=):
@@ -73,7 +73,7 @@ A usable clock hour, scored by each detector from its inputs; alerts are then ju
 - In split A of the rehearsal, each detector with the state scores the hours inside the four reported leaks above its line (=figures/b-rehearsal.png=).
 
 * 2. Hypotheses, tests and verdicts
-Judged on 2022: the five reported failures (three air leaks, two oil leaks), each file on its own list, and quiet days. Every detector is fitted on 2020, its line at the 99th percentile; the rule runs on each 2022 file. Full rules in =case.json= and =checkpoint.md=; agreed by Kay on 2026-12-01 and committed, with the hold-back, before any 2022 value beyond the quiet day was read.
+Judged on 2022: the five reported failures (three air leaks, two oil leaks), each file on its own list, and quiet days. Every detector is fitted on 2020, its line at the 99th percentile; the rule runs on each 2022 file. Full rules in =case.json= and =checkpoint.md=; agreed by the author on 2026-12-01 and committed, with the hold-back, before any 2022 value beyond the quiet day was read.
 
 | # | Statement | Deciding number | Supported | Rejected | Rehearsal A / B |
 |---|---|---|---|---|---|

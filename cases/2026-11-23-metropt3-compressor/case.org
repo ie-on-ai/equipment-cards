@@ -61,7 +61,7 @@ Whether the train was in service, where it was, and any maintenance other than t
 ** Inferred meanings (not documented)
 In =case.json= under =inferred=: the under-load threshold, the every-tenth-reading file, and the second failure's maintenance date.
 
-** Unit of analysis (proposal, for Kay to confirm)
+** Unit of analysis (proposal, for the author to confirm)
 The load cycle.
 
 [[file:figures/a-load-cycle.png]]
@@ -82,7 +82,7 @@ Source: =out/cycles-summary.csv=; 12,500 cycles (=out/cycles-count.csv=).
 - Loads start at a median panel pressure of 8.10 bar, close to the 8.2 bar the description gives.
 
 * 2. Hypotheses, tests and verdicts
-Three hypotheses, agreed with Kay (=checkpoint.md= §4 and §7). The rules were fixed before any failure window was looked at and are written at the top of =scripts/10-tests.R=. Verdicts are assembled from =out/verdict-H*.csv=.
+Three hypotheses, agreed with the author (=checkpoint.md= §4 and §7). The rules were fixed before any failure window was looked at and are written at the top of =scripts/10-tests.R=. Verdicts are assembled from =out/verdict-H*.csv=.
 
 | # | Statement | Deciding number | Verdict | Evidence |
 |---+---+---+---+---|
@@ -91,7 +91,7 @@ Three hypotheses, agreed with Kay (=checkpoint.md= §4 and §7). The rules were 
 | H3 | A daily watch would have warned beforehand without many false alerts | warned for 0 of 4 (rejected at 1 or fewer); fires on 16.5% of quiet days (needs 5% or less) | rejected | =out/h3-warnings.csv=, =out/h3-summary.csv= |
 
 ** A finer grain, tested afterwards
-After the daily tests Kay said to go on with a finer grain. H4's rule was written in =checkpoint.md= §8 before any hourly value was computed. It was amended once the same day, still before any hourly value, when a unit test on made-up numbers showed the first wording collapses (§8 records this). The git history cannot show that order: the rule and the test were not committed before the test was run, so this rests on the record in §8. From now on a rule is committed before its test runs.
+After the daily tests the author said to go on with a finer grain. H4's rule was written in =checkpoint.md= §8 before any hourly value was computed. It was amended once the same day, still before any hourly value, when a unit test on made-up numbers showed the first wording collapses (§8 records this). The git history cannot show that order: the rule and the test were not committed before the test was run, so this rests on the record in §8. From now on a rule is committed before its test runs.
 
 | # | Statement | Deciding number | Verdict | Evidence |
 |---+---+---+---+---|

@@ -1,4 +1,4 @@
-# Checkpoint: heavy clay line (2026-11-23; agreed by Kay the same day)
+# Checkpoint: heavy clay line (2026-11-23; agreed by the author the same day)
 
 ## What has and has not been opened
 - The data comes as two periods, before and after a Lean Six Sigma programme. Split **before the first look**: "before" is known, "after" is held back.
@@ -48,4 +48,4 @@ All four are judged on the after period.
 ## Question for you
 Do you agree to the unit (one shift date), the split, and the four hypotheses and rules as written? If yes, I commit them and then open the after period.
 
-**Kay's answer (2026-11-23):** "agreed. commit". The unit, the split and the four rules stand as written above. The after period had been read only for its shape when this was committed.
+**The author's answer (2026-11-23):** "agreed. commit". The unit, the split and the four rules stand as written above. The after period had been read only for its shape when this was committed.

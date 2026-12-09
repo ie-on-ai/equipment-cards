@@ -71,7 +71,7 @@ Stops under about 3 minutes, machine signals, the shift plan, which machine is t
 ** Inferred meanings (not documented)
 In =case.json= under =inferred=: how availability, performance and quality are computed; that stops under about 3 minutes are not listed; that the ideal-quantity column is a quantity.
 
-** Unit of analysis (proposal, for Kay to confirm)
+** Unit of analysis (proposal, for the author to confirm)
 One shift date: the plant's OEE row for a date, beside that date's stops from the stop list.
 
 [[file:figures/a-what-a-shift-date-is.png]]
@@ -86,7 +86,7 @@ One real shift date (=out/checkpoint-example-day.csv=). What it is not: it is no
 - Every stop's duration equals its end minus its start to within a minute (=out/census-file.csv=).
 
 * 2. Hypotheses, tests and verdicts
-The unit, the split and the rules were agreed with Kay (=checkpoint.md=) and committed before the after period was opened; until then only its shape had been read (=out/test-after.csv=).
+The unit, the split and the rules were agreed with the author (=checkpoint.md=) and committed before the after period was opened; until then only its shape had been read (=out/test-after.csv=).
 
 | # | Statement | Deciding number | Verdict | Evidence |
 |---+---+---+---+---|

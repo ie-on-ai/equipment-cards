@@ -135,7 +135,7 @@ What the review found about the rules (the verdicts stand as the rules give them
 
 ## Agreed
 
-Kay agreed H1 to H7 as written on 2026-12-01 ("go on with approval"). The hold-back and the checkpoint were committed together before the test opened 2022.
+The author agreed H1 to H7 as written on 2026-12-01 ("go on with approval"). The hold-back and the checkpoint were committed together before the test opened 2022.
 
 ## Recommendation
 

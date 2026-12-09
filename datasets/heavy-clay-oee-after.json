@@ -10,5 +10,12 @@
   "guidebook_rel_path": "files/zenodo/heavy-clay-oee/2025-12-08/README.md",
   "rel_path": "files/zenodo/heavy-clay-oee/2025-12-08/OEEdataset_afterLSS.csv",
   "sha256": "33a0c4703c8defe596bee5a45026ceed4225407192f32ec9bd08ede6e1c75568",
-  "bytes": 4721
+  "bytes": 4721,
+  "access": "open",
+  "licence": "CC-BY-4.0",
+  "publish": {
+    "decision": "yes",
+    "date": "2026-12-01",
+    "note": "published in ie-on-ai/equipment-cards"
+  }
 }

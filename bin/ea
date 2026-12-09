@@ -1,0 +1,32 @@
+#!/usr/bin/env bash
+# Runs ea, the tool that reruns and checks the cases, on this checkout: bin/ea reproduce CASE,
+# bin/ea verify, bin/ea fetch, bin/ea run, bin/ea compare and bin/ea steps. ea comes from the
+# public repository github.com/ie-on-ai/engineer-ontology, and tools/ea.pin names the commit this
+# repository runs. That commit is built once with Rust's cargo, outside this tree, and kept under
+# its id. EA_SOURCE may name a local clone of that repository to build from instead.
+url="https://github.com/ie-on-ai/engineer-ontology.git"
+root="$(cd "$(dirname "$0")/.." && pwd -P)" || exit 70
+pin="$(grep -v -e '^#' -e '^[[:space:]]*$' "$root/tools/ea.pin" 2>/dev/null | head -n 1 | tr -d '[:space:]')"
+[[ "$pin" =~ ^[0-9a-f]{40}$ ]] || { echo "ea: tools/ea.pin must hold one full commit id of $url" >&2; exit 70; }
+cache="${XDG_CACHE_HOME:-$HOME/.cache}/engineer-ontology"
+bin="$cache/$pin/ea"
+if [ ! -x "$bin" ]; then
+  command -v cargo >/dev/null || { echo "ea: building ea needs Rust's cargo (https://rustup.rs)" >&2; exit 70; }
+  repo="${EA_SOURCE:-$cache/source.git}"
+  if ! git -C "$repo" cat-file -e "$pin^{commit}" 2>/dev/null; then
+    [ -z "$EA_SOURCE" ] || { echo "ea: commit $pin is not in $EA_SOURCE" >&2; exit 70; }
+    if ! { [ -d "$repo" ] || git init --quiet --bare "$repo"; } || ! git -C "$repo" fetch --quiet "$url" '+refs/heads/*:refs/heads/*'; then
+      echo "ea: could not fetch $url" >&2; exit 70
+    fi
+    git -C "$repo" cat-file -e "$pin^{commit}" 2>/dev/null || { echo "ea: commit $pin is not in $url" >&2; exit 70; }
+  fi
+  mkdir -p "${bin%/*}" && work="$(mktemp -d "${bin%/*}/build-XXXXXX")" || exit 70
+  git -C "$repo" archive "$pin" | tar -x -f - -C "$work"
+  # A release build: ea checks the sha256 of data files of up to a few GB.
+  if [ -f "$work/Cargo.toml" ] && CARGO_TARGET_DIR="$work/target" cargo build --quiet --locked --release -p ea --manifest-path "$work/Cargo.toml" >&2; then
+    mv "$work/target/release/ea" "$bin"
+  fi
+  rm -rf "$work"
+  [ -x "$bin" ] || { echo "ea: commit $pin of $url did not build" >&2; exit 70; }
+fi
+EA_ROOT="$root" exec "$bin" "$@"

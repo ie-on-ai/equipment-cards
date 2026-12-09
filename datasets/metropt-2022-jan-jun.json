@@ -11,5 +11,12 @@
   "terms": "Creative Commons Attribution 4.0 International (CC BY 4.0), as stated on the Zenodo record (docs/zenodo-record-7766691.json beside the data). No account. Nothing is redistributed from this repo.",
   "citation": "Veloso, B., Ribeiro, R. P., Gama, J., & Pereira, P. M. (2022). The MetroPT dataset for predictive maintenance. Scientific Data, 9, 764. https://doi.org/10.1038/s41597-022-01877-3. Data: MetroPT: A Benchmark dataset for predictive maintenance, Zenodo, https://doi.org/10.5281/zenodo.6854240",
   "guidebook_rel_path": "files/zenodo/metropt-2022-6854239/v2/docs/veloso-2022-scientific-data.xml",
-  "checksums": "md5 83c713c0f8a6c2f24418cca999b2a8eb as given by Zenodo for both record versions; matches"
+  "checksums": "md5 83c713c0f8a6c2f24418cca999b2a8eb as given by Zenodo for both record versions; matches",
+  "access": "open",
+  "licence": "CC-BY-4.0",
+  "publish": {
+    "decision": "yes",
+    "date": "2026-12-01",
+    "note": "published in ie-on-ai/equipment-cards"
+  }
 }

@@ -9,6 +9,13 @@
   "bytes": 218381995,
   "retrieved_at": "2026-11-23",
   "terms": "Creative Commons Attribution 4.0 International (CC BY 4.0), as stated on the UCI page (a copy is in docs/ beside the data).",
-  "citation": "Davari, N., Veloso, B., Ribeiro, R., & Gama, J. (2023). MetroPT-3 Dataset. UCI Machine Learning Repository. https://doi.org/10.24432/C5VW3R",
-  "guidebook_rel_path": null
+  "citation": "Davari, N., Veloso, B., Ribeiro, R., & Gama, J. (2021). MetroPT-3 Dataset. UCI Machine Learning Repository. https://doi.org/10.24432/C5VW3R",
+  "guidebook_rel_path": null,
+  "access": "open",
+  "licence": "CC-BY-4.0",
+  "publish": {
+    "decision": "yes",
+    "date": "2026-12-01",
+    "note": "published in ie-on-ai/equipment-cards"
+  }
 }

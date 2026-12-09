@@ -18,5 +18,12 @@
       "sha256": "eea568baf3c2229096d7d294cf0b096b5502bd96d92c0b80a65b84714059be8e",
       "source_url": "https://archive.ics.uci.edu/static/public/179/secom.zip"
     }
-  ]
+  ],
+  "access": "open",
+  "licence": "CC-BY-4.0",
+  "publish": {
+    "decision": "yes",
+    "date": "2026-12-01",
+    "note": "published in ie-on-ai/equipment-cards"
+  }
 }

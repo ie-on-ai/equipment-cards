@@ -1,0 +1,104 @@
+{
+  "cases": [
+    {
+      "id": "2026-11-23-heavy-clay-line",
+      "title": "A brick production line: where is OEE lost, and does the plant's figure agree with its stop list?",
+      "question": 1,
+      "dataset": "heavy-clay-stops",
+      "status": "done",
+      "findings": [
+        {
+          "id": "F1",
+          "statement": "OEE on this line is lost in availability. After the programme availability is the largest of the three OEE losses on all 43 shift dates (medians: availability 0.711, performance 0.949, quality 0.981), as it was on 61 of 62 before."
+        },
+        {
+          "id": "F2",
+          "statement": "On like-for-like dates the OEE shows no movement: on shift dates with 12 planned hours or less the median is 0.664 before the programme (50 dates) and 0.666 after (43 dates), a difference of +0.002 (rank-sum p 0.52); the means are 0.653 and 0.643, and median availability 0.714 and 0.711. Over all dates the median rises from 0.608 to 0.666, which is not distinguishable from chance either (p 0.27), and described after the test, that rise is the twelve long dates of October 2025. Those dates carry 14.8 to 16.5 planned hours, of which 6.7 to 8.1 are neither running nor a listed stop, and have a median OEE of 0.367. On every one of them the stops lie between 07:15 and 15:30, the same single-shift window as on other dates; they ran a median of 6.0 hours against 5.2 and made a median of 26,794 pieces against 29,456. Planned time less the gap is 7.2 to 8.7 hours. So they look like one shift's work recorded against about two shifts' planned time: the low OEE on those dates is a matter of the planned time, not of poor running. Why the planned time was set so is not known. After the programme no such date occurs and the time balances within 5 minutes on 42 of 43 dates, against 15 of 62 before. One more date, 2025-10-31 (10.6 planned hours, a gap of 2.9), stayed inside the like-for-like group. The 12-hour cut was fixed before the test but after the before period had been seen. Unplanned stop time per running hour is 19.0 minutes before and 18.5 after. None of this says what the programme did: there is no comparison line, the season differs and the product mix is not controlled."
+        },
+        {
+          "id": "F3",
+          "statement": "Undecided (H3 ended as cannot tell, at 48.8% against a line of 50%). The three reasons that led before the programme hold under half of the unplanned minutes after it, because the mix changed. Described after the test, per 100 running hours: automation failure fell from 542 to 192 minutes and manual brick handling from 539 to 343, while rack starvation rose from 28 to 343 and 'other failure' from 6 to 150; six reasons appear that were not used before (wire failure, extrusion defects, wet bricks, cracked bricks, lack of operators, greasing). Whether stops moved or were renamed cannot be told: the categories are the plant's own and their use may have changed with the programme. The location labelled hacking station holds 39.3% of unplanned minutes before and 39.6% after; counting every label that names it (a robot at the hacking station before, a de-hacking station after), 44.0% before and 39.8% after."
+        },
+        {
+          "id": "F4",
+          "statement": "Undecided (H1 ended as cannot tell). The stop list and the OEE file agree on unplanned stop time on 38 of 43 shift dates after the programme (88.4%, against a line of 90%), and two dates are in the stop list only. Described after the test: four of the five misses are 90 to 132 seconds on dates with 8 to 14 stops, in both directions, which fits the after file giving every duration as a whole number of minutes (15.1% were before). The fifth, 2026-04-03, is not rounding: the stop list holds 24 minutes more unplanned time than the OEE file, whose row for that date has a planned time of 2.5 hours and a performance of 1.08, while stops are listed from 07:19 to 15:00. That one date is the whole net gap between the files: the totals differ by 0.55% with it and by 0.05% without. The two dates in the stop list only each hold a single entry of planned time not counted in OEE (480 and 330 minutes). Before the programme the two files agreed on all 62 dates."
+        },
+        {
+          "id": "F5",
+          "statement": "Described, not tested. A stop list of this kind leaves out the short stops, and the two periods' lists are not like for like. Before the programme no stop of 3 minutes or less is listed (the shortest of 635 is 3.1 minutes); after it 42 of 540 are, down to 2 minutes, and all durations are whole minutes. So counts and lengths of stops cannot be compared across the periods: unplanned stops per running hour go from 1.34 to 1.77, the median stop from 9 to 7 minutes, and the share of unplanned hours in stops over 30 minutes from 35.1% to 18.9%, and part of each change may be the recording. Total unplanned minutes per running hour, 19.0 and 18.5, is the safer figure. Before the programme, on 13 of 62 dates more than an hour of planned time is neither running nor a listed stop."
+        }
+      ]
+    },
+    {
+      "id": "2026-11-23-metropt3-compressor",
+      "title": "Metro train compressor: do the reported air leaks show beforehand, and what should the operator watch?",
+      "question": 5,
+      "dataset": "metropt-3",
+      "status": "done",
+      "findings": [
+        {
+          "id": "F1",
+          "statement": "Three of the four reported air leaks pass the daily-grain test: the share of recorded time under load on the window days against the two weeks before is 0.987 against 0.088 (failure 1), 0.988 against 0.166 (failure 3) and 0.467 against 0.126 (failure 4); the second is 0.242 against 0.174. Read after the tests, inside the reported windows themselves the share is 0.986, 0.991, 0.991 and 0.967: all four leaks show, and the daily grain dilutes the two short windows (6.5 and 4.5 hours). The rest between loads tells mostly the same story and is not an independent result: on the heavy days it sits at the sampling floor of one reading (10 s), where 12.8% of all rests lie. Only failure 4 gives a resolved rest: 327 s against 957 s."
+        },
+        {
+          "id": "F2",
+          "statement": "This daily watch (the under-load share against the median plus 3 MAD of the previous 14 usable days) did not fire in the 3 days before any of the four reported leaks; on those days the share is between 0.00 and 0.16. It fires on the first reported day for 3 of the 4. It also fires on 21 of 127 quiet days (16.5%), clustered in March, May and June. This is one rule, one measure, a daily grain, one compressor and four events; whether anything moves within the day before a leak was not tested."
+        },
+        {
+          "id": "F3",
+          "statement": "Described, read after the tests; the 0.4 line was drawn after seeing the data. Eight usable days outside every reported window have an under-load share of 0.44 or more, and four of them (2020-03-29, 05-20, 06-23, 06-24) have 0.96 or more, the same picture as the reported leaks. The watch fired on all eight, and seven of them were counted as quiet days, so they are a third of its 21 false alerts. Whether these are leaks that were not reported or something else that keeps the compressor loaded cannot be told from the file."
+        },
+        {
+          "id": "F4",
+          "statement": "An hourly watch does not give a day's notice either, and it is noisier. By the rule, a sustained alert (two hours in a row above the hourly baseline, both ending before the reported start) begins in the 24 hours before the start for 1 of the 4 failures: 14.5 hours before failure 4. For failure 3 it begins an hour before the start but is not confirmed until after it; for failure 2 half an hour before; for failure 1 in the hour of the start, which is a date-only time in the report. Counting any sustained alert that begins before the start would give 3 of 4, and the verdict would be the same, because a sustained alert begins on 35 of 132 quiet days (26.5%; without the high days that have no report, 32 of 126, 25.4%). The one warning rests on a thin baseline: only 15 of the 24 hours before failure 4 could be judged, and 14 of them alert. One compressor, four events, one rule."
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-secom-yield",
+      "title": "A semiconductor line (SECOM): do its process signals tell the entities that fail line test from those that pass, later in production?",
+      "question": 4,
+      "dataset": "uci-secom",
+      "status": "done",
+      "findings": [
+        {
+          "id": "F1",
+          "statement": "Neither the PCA monitor of passing entities (AUC 0.546, redraws 0.437 to 0.656) nor the published kind of supervised score (0.600, 0.480 to 0.711) told the 27 later fails from 496 passes clearly; a score with no signal spans 0.391 to 0.612 here (found in review). Knowing the period, which took labels as they came, reached 0.621, the same size as the supervised score. The supervised score's 40 signals change between fit windows (11 to 16 shared)."
+        },
+        {
+          "id": "F2",
+          "statement": "The published kind of number mostly measures time: random ten-fold cross-validation over the known gave 0.642 against 0.600 on the held (H3 cannot tell, 0.042); found in review, on the known the random-fold score follows test time (rank correlation -0.677), time alone gives 0.694, and within weeks the score gives 0.487."
+        },
+        {
+          "id": "F3",
+          "statement": "The monitor flagged 57 of 496 later passes (0.115), against 0.070 with no drift (found in review); H4's lower line (0.05) was out of reach."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-metropt-learned-detectors",
+      "title": "A metro train's compressor (MetroPT, Porto): do learned anomaly detectors, fitted on 2020, catch the 2022 failures with fewer false alerts than a rule?",
+      "question": 5,
+      "dataset": "metropt-2022-jan-jun",
+      "status": "done",
+      "findings": [
+        {
+          "id": "F1",
+          "statement": "Fitted on 2020, the learned detectors alerted on every quiet day of one 2022 unit's file, whose four channels read flat or zero, and on almost none of the other's. Pooled, the isolation forest and the autoencoder with the state detected 5 of 5 failures with false alerts on 110 and 112 of 168 quiet days, over three times the rule's 0.199 (H1 to H4 rejected). Found in review: all of those false-alert days are in the January-to-June file (110 of 110), where the pressure, oil-level and flow-pulse switches read zero and the reservoir pressure is flat (correlation -0.078 with the tank pressure, against 1 elsewhere); in the April-to-July file the detectors with the state alerted on 0 and 2 of 58 quiet days and detected both failures, while the rule alerted on 22 of 55."
+        },
+        {
+          "id": "F2",
+          "statement": "The warnings and the oil-leak catches are empty in one file and unproven in the other. H5 (3 of 5 warned 2 h ahead, all four detectors alike) and H7 (both oil leaks caught, 4 of 4; the rule 1 of 2) are supported as the rules read. In the January-to-June file they come from alerting in every hour; in the April-to-July file the detectors with the state alerted in 0.103 of the 24 hours before the two failures and in 0 to 0.012 of quiet hours, too late for the 2 h definition, on two failures (found in review)."
+        },
+        {
+          "id": "F3",
+          "statement": "Giving the detectors the compressor's state, read phase by phase, made no clear difference in 2022 (H6 cannot tell): the isolation forest did about the same with or without it, the autoencoder worse."
+        },
+        {
+          "id": "F4",
+          "statement": "Described after the tests, not a tested verdict: refitted on each 2022 file's own first weeks (878 and 491 hours), no detector alerted on any of 102 quiet days; the isolation forest with the state detected 3 of 5 failures, as many as the rule, which alerted on 16 of those quiet days (0.157). The cuts were chosen with the failure list known, and each refit matched its own file's channels. Fitted on 2020 without the four flat or zero channels, the autoencoder with the state detected 4 of 5 at 0.06 (found in review)."
+        }
+      ]
+    }
+  ]
+}
